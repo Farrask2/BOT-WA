@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Rahasia (JANGAN di-commit)
+credentials.json
+.env
+.env.*
+auth_info/
+auth_info_*/
+
+# Data pribadi
+reminders.json
+keuangan.json
+
+# Log & cache
+*.log
+npm-debug.log*
+.npm/
+.cache/
+
+# File sementara
+*.tmp
+*.bak
+*.backup
+index.js.backup
+Thumbs.db
+desktop.ini
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
